@@ -2,8 +2,8 @@
 # The cask for the project's own tap. scripts/release fills in the version and sha256 from the
 # notarized zip it builds; the url follows the release's tag.
 cask "front-desk" do
-  version "0.1.0"
-  sha256 "25c3141a500c5811c326a787195168fd8690d7650196a8d8c7f1cbf2f4d35c59"
+  version "0.1.1"
+  sha256 "d5f1692bc1e4b04ba0c8e6c9692da41cc7c80f061c0d172b185388c9d05dec6a"
 
   url "https://github.com/AlmanacCode/front-desk/releases/download/v#{version}/Front-Desk-#{version}.zip"
   name "Front Desk"
@@ -21,6 +21,10 @@ cask "front-desk" do
 
   app "Front Desk.app"
   binary "#{appdir}/Front Desk.app/Contents/Helpers/computer"
+
+  caveats <<~EOS
+    Open Front Desk from Applications to finish setup.
+  EOS
 
   uninstall quit: "com.usealmanac.computeruse"
 
