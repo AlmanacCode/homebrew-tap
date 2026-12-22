@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: MIT
 # Managed by .github/workflows/release.yml in AlmanacCode/CanYouSeeMyScreen.
 cask "canyouseemyscreen" do
-  version "0.4.0"
-  sha256 "6eb05149ab02624bdb14283383b2201d2426dd4c34b09357ba8062f81ff46546"
+  version "0.4.1"
+  sha256 "3afee6aa683fc347c3eb1523210c580cc42094e1c3bbe076e99c147ff5c4a0e8"
 
   url "https://github.com/AlmanacCode/CanYouSeeMyScreen/releases/download/v#{version}/CanYouSeeMyScreen-#{version}.dmg"
   name "Can You See My Screen"
