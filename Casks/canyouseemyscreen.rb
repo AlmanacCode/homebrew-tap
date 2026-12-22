@@ -1,13 +1,13 @@
 # SPDX-License-Identifier: MIT
-# Managed by .github/workflows/release.yml in AlmanacCode/can-you-see-my-screen.
-cask "can-you-see-my-screen" do
+# Managed by .github/workflows/release.yml in AlmanacCode/CanYouSeeMyScreen.
+cask "canyouseemyscreen" do
   version "0.4.0"
   sha256 "6eb05149ab02624bdb14283383b2201d2426dd4c34b09357ba8062f81ff46546"
 
-  url "https://github.com/AlmanacCode/can-you-see-my-screen/releases/download/v#{version}/CanYouSeeMyScreen-#{version}.dmg"
+  url "https://github.com/AlmanacCode/CanYouSeeMyScreen/releases/download/v#{version}/CanYouSeeMyScreen-#{version}.dmg"
   name "Can You See My Screen"
   desc "Hold a shortcut, show your screen and talk — your agent sees what you meant"
-  homepage "https://github.com/AlmanacCode/can-you-see-my-screen"
+  homepage "https://github.com/AlmanacCode/CanYouSeeMyScreen"
 
   depends_on macos: :sequoia
 

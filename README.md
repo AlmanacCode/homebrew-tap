@@ -5,10 +5,10 @@
 Hold `fn + control`, draw on your screen, and talk — your coding agent sees what you meant. Requires macOS 15 or later:
 
 ```sh
-brew install --cask almanaccode/tap/can-you-see-my-screen
+brew install --cask almanaccode/tap/canyouseemyscreen
 ```
 
-[Can You See My Screen source, releases and setup guide](https://github.com/AlmanacCode/can-you-see-my-screen)
+[Can You See My Screen source, releases and setup guide](https://github.com/AlmanacCode/CanYouSeeMyScreen)
 
 ## Front Desk
 
